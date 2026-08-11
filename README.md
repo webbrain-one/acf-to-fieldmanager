@@ -1,3 +1,5 @@
+
+
 Advanced Custom Fields (ACF) to Fieldmanager - v0.1
 ==
 
@@ -49,7 +51,7 @@ $legacy_fields = array(
 	),
 	'hotels' => array(
 		'new_name' => 'new_hotels',
-		'value' => get_post_meta( $post_id, 'locations', true ),
+		'value' => get_post_meta( $post_id, 'hotels', true ),
 	),
 );
 
